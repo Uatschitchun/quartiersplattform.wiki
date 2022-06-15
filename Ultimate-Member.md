@@ -16,7 +16,7 @@ Hier finden sich alle Informationen und Einstellungen die für die korrekte Einr
 
 #### Einstellungen Formulare
 1. Tragen Sie auf der Seite `Profil` "*Dashboard-Menu --> Seiten --> Profil*" den Shortcode von Ultimate Member für das Profil Formular ein. Diesen finden Sie in den Ultimate Member Einstellungen im Bereich Formulare (kopieren&einfügen).
-![Formulare](/documentation/assets/UM_Profilseite_Shortcode_.jpg)
+![Formulare](https://github.com/Uatschitchun/quartiersplattform/blob/dokumentation/documentation/assets/UM_Profilseite_Shortcode_.jpg)
 
 <br>
 <br>
