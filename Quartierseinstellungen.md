@@ -1,4 +1,4 @@
-![Quartiersplattform Banner](https://github.com/studio-arrenberg/quartiersplattform/raw/main/.github/assets/quartiersplattform-banner-02.jpg)
+![Quartiersplattform Banner](https://github.com/uatschitchun/quartiersplattform/raw/main/assets/quartiersplattform-banner-02.jpg)
 
 ## Dokumentation für die Quartiersplattform
 Hier finden sich alle Informationen und Einstellungen die für die korrekte Einrichtung der Quartiersplattform benötigt werden.
@@ -6,6 +6,7 @@ Hier finden sich alle Informationen und Einstellungen die für die korrekte Einr
 #### Allgemeine Quartierseinstellungen
 1. Legen Sie die Seite Datenschutzerklärung mit den Informationen Ihrer Organisation für die Quartiersplattform an, indem Sie auf die Schaltfläche klicken.
 ![Quartierseinstellungen](/documentation/assets/QP_Datenschutz_Documentation.jpg)
+
 
 In der erscheinenden Seite klicken Sie auf `Erstellen`. Es gibt noch keine vorgefertigte Seite im Auswahlmenü darunter.
 <br>
