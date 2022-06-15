@@ -10,7 +10,7 @@ Hier finden sich alle Informationen und Einstellungen die für die korrekte Einr
 2. Aktivieren Sie das Plugin.
 3. Öffnen Sie den Bereich Ultimate Member im Wordpress Admin Panel.
 4. Erstellen Sie die Seiten durch das Ultimate Member Plugin.
-![Seiteneinstellungen](/documentation/assets/UM_Pages_Documentation.jpg)
+!![Seiteneinstellungen](https://github.com/Uatschitchun/quartiersplattform/blob/main/documentation/assets/UM_Pages_Documentation.jpg)
 <br>
 <br>
 
