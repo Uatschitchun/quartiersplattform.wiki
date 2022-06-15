@@ -1,0 +1,1 @@
+![Quartiersplattform Banner](https://github.com/uatschitchun/quartiersplattform/raw/main/.github/assets/quartiersplattform-banner-02.jpg)
