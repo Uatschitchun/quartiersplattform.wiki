@@ -1,4 +1,4 @@
-![Quartiersplattform Banner](https://github.com/studio-arrenberg/quartiersplattform/raw/main/.github/assets/quartiersplattform-banner-02.jpg)
+![Quartiersplattform Banner](https://github.com/uatschitchun/quartiersplattform/raw/main/.github/assets/quartiersplattform-banner-02.jpg)
 
 ## Dokumentation für die Quartiersplattform
 Hier finden sich alle Informationen und Einstellungen die für die korrekte Einrichtung des Plugins Ultimate Member benötigt werden.
