@@ -1,6 +1,6 @@
 ![Quartiersplattform Banner](https://github.com/studio-arrenberg/quartiersplattform/raw/main/.github/assets/quartiersplattform-banner-02.jpg)
 
-## Einstellungen für Beta Tester
+## Einstellungen für Beta Tester (First mover)
 Über die Benutzerrolle "First Mover" besteht die Möglichkeit, noch vor der veröffentlichung der Quartiersplattform ausgewählten Benutzern Zugriff zu gewährleiten. Diese überspringen die Wartungsseite und können so Projekte, Angebote und Fragen noch vor der Veröffentlichung posten.
 
 
