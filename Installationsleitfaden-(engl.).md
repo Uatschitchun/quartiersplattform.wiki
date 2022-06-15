@@ -2,10 +2,10 @@ I've tried to document my installation procedure. Maybe helpful to others
 
 ## Create Database
 * Depends on your hosting environment. 
-* Note DB-Host, -name, -user & -password
+* Note DB-Host (URL), -name, -user & -password
 ## Install Wordpress
-* ssh login to webspace
-* download latest.zip from WP.org
+* `ssh` login to webspace (if you've got no SSH login, you're also able to use FTP. Downloading & unpacking is done locally and the folder is transferred via FTP then)
+* download `latest.zip` from WP.org
 
 `wget https://wordpress.org/latest.zip`
 * unpack
@@ -37,6 +37,7 @@ So here's the alternative and probably the better way to go by cloning the QP-re
 cd ~/wordpress/wp-content/themes
 git clone https://github.com/studio-arrenberg/quartiersplattform.git
 ```
+* now you only need to activate the theme in WP-Dashboard
 ### Alternative #2 - Download ZIP from repo's main page
 Another possible solution is to download the ZIP by clicking `Code --> Download ZIP` on the repo's main page, upload and install it like explained above 
 
@@ -58,7 +59,7 @@ The documentation is missing the correct picture atm. This will get **FIXED** wi
 
 **QUESTION**: How is a user able to delete his/her account!? The documentation is unclear here and there's no option in the user's menu. See [Issue #130](https://github.com/studio-arrenberg/quartiersplattform/issues/130)
 * The next step in documentation, deactivation of `Profilweiterleitung & Mitgliederverzeichnis` in `Ultimate Member --> Einstellungen --> Allgemein --> Konto` seems to be obsolete, if I get the documentation correct. Those settings are already deactivated. Activating them isn't even possible.
-FIXED, PR: https://github.com/studio-arrenberg/quartiersplattform/pull/136
+**FIXED**, PR: https://github.com/studio-arrenberg/quartiersplattform/pull/136
 * Go to `Ultimate Member --> Einstellungen --> E-Mail` and deactivate all but `Willkommens-, Aktivierungs- & beiden Passwort E-Mails`. I even also used the chance to get the `Betreff` of each Mail in a continous manner by starting them with `{site_name} - ...`. I even activated the `Neuer Benutzer Benachrichtigung` for the Admin-User to be notified about new users. May be of interest in the beginning.
 * I left out the last step, `Einstellungen --> Weiterleitungen` here, as the documentation states that this is automated now.
 
@@ -74,7 +75,7 @@ FIXED, PR: https://github.com/studio-arrenberg/quartiersplattform/pull/136
 * If you also want the user to check the `Datenschutzerklärung` when registering, there's an option on the right side for it. Change drop-down menu to `Ja` and set the correct page for your `Datenschutzerklärung`. The rest may stay like it is.
 * After you're done, hit `Aktualisieren` in the upper right to save your changes.
 ### WP Mail SMTP
-* Install Plugin as stated in the Dashboard by clicking the button, install and activate it: https://github.com/studio-arrenberg/quartiersplattform/blob/main/documentation/WP_Mail_SMTP.md
+* Install Plugin as stated in the Dashboard by clicking the button, install and activate it: [Documentation](https://github.com/studio-arrenberg/quartiersplattform/blob/main/documentation/WP_Mail_SMTP.md)
 * After activating it, use the setup wizard. 
 * Choose `Benutzerdefinierter SMTP Server`, hit next
 * After setting up smtp server, TLS, Port and authentication and finishing up the wizard (no more entries needed), I got 2 errors displayed (SPF & DMARC), but test mail was sent correctly.
