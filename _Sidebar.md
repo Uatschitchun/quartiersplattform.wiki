@@ -4,6 +4,6 @@
     * [Einstellungen für Beta Tester](https://github.com/Uatschitchun/quartiersplattform/wiki/Einstellungen-f%C3%BCr-Beta-Tester)
     * [WP Mail SMTP](https://github.com/Uatschitchun/quartiersplattform/wiki/WP-Mail-SMTP)
 * [Installationsleitfaden](https://github.com/Uatschitchun/quartiersplattform/wiki/Installationsleitfaden)
-    * [English](https://github.com/Uatschitchun/quartiersplattform/wiki/Installationsleitfaden-(engl.))
     * [Deutsch](https://github.com/Uatschitchun/quartiersplattform/wiki/Installationsleitfaden-(deutsch))
+    * [English](https://github.com/Uatschitchun/quartiersplattform/wiki/Installationsleitfaden-(engl.))
 * [Notizen zur Entwicklung](https://github.com/Uatschitchun/quartiersplattform/wiki/Notizen-zur-Entwicklung-der-QP)
