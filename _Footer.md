@@ -1,0 +1,1 @@
+https://github.com/Uatschitchun/quartiersplattform/blob/main/.github/assets/quartiersplattform-banner-04.jpeg
