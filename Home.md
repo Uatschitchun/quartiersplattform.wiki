@@ -5,6 +5,6 @@ Hier finden sich alle Informationen und Einstellungen die für die korrekte Einr
 Unter den nachfolgenden Links finden sich die Einstellungen für die einzelnen Plugins:
 
 #### [Ultimate Member](https://github.com/Uatschitchun/quartiersplattform/wiki/Ultimate-Member)
-#### [Quartierseinstellungen](https://github.com/uatschitchung/quartiersplattform/blob/main/documentation/quartierseinstellungen.md) 📑
-#### [Einstellungen für Beta Tester](https://github.com/uatschitchun/quartiersplattform/blob/main/documentation/First_Mover.md) 📑
-#### [WP Mail SMTP](https://github.com/uatschitchun/quartiersplattform/blob/main/documentation/WP_Mail_SMTP.md) 📑
+#### [Quartierseinstellungen](https://github.com/Uatschitchun/quartiersplattform/wiki/Quartierseinstellungen)
+#### [Einstellungen für Beta Tester](https://github.com/Uatschitchun/quartiersplattform/wiki/Einstellungen-f%C3%BCr-Beta-Tester)
+#### [WP Mail SMTP](https://github.com/Uatschitchun/quartiersplattform/wiki/WP-Mail-SMTP)
