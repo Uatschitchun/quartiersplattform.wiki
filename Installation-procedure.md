@@ -1,4 +1,3 @@
-
 # Installation
 I've tried to document my installation procedure. Maybe helpful to others
 
