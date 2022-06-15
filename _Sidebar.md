@@ -6,3 +6,4 @@
 * [Installationsleitfaden](https://github.com/Uatschitchun/quartiersplattform/wiki/Installationsleitfaden)
     * [English](https://github.com/Uatschitchun/quartiersplattform/wiki/Installationsleitfaden-(engl.))
     * [Deutsch](https://github.com/Uatschitchun/quartiersplattform/wiki/Installationsleitfaden-(deutsch))
+* [Notizen zur Entwicklung](https://github.com/Uatschitchun/quartiersplattform/wiki/Notizen-zur-Entwicklung-der-QP)
